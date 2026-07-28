@@ -1,5 +1,3 @@
-markdown
-
 ---
 name: Feature Request
 about: Suggest an idea or a new feature for this project
